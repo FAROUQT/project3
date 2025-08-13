@@ -1,0 +1,37 @@
+solar_ai_project/
+├── assets/
+│   ├── images/                 # صور الحزم والواجهة
+│   └── icons/                  # أيقونات واجهة المستخدم
+│
+├── ai/
+│   ├── model.py                # السكربت الأساسي للتحليل الذكي
+│   ├── rules_config.json       # قواعد اقتراح الحزم
+│   └── test_samples/           # عينات لبيانات الاستهلاك للاختبار
+│
+├── data/
+│   ├── packages.json           # تعريف الحزم ومكوناتها وأسعارها
+│   └── discounts.json          # معلومات الخصومات للحزم المختلفة
+│
+├── frontend/
+│   ├── index.html              # الصفحة الرئيسية
+│   ├── form.html               # صفحة إدخال البيانات من العميل
+│   ├── package_suggestion.html# صفحة عرض الحزمة المقترحة
+│   └── styles/                 # ملفات CSS لتنسيق الواجهة
+│
+├── backend/
+│   ├── app.py                  # نقطة تشغيل الواجهة الخلفية (Flask أو أي إطار)
+│   └── input_processor.py      # معالجة بيانات الإدخال من العميل
+│
+├── translate/
+│   ├── translate.js            # تكامل Google Translate API
+│   └── languages.json          # تعريف اللغات المدعومة
+│
+├── docs/
+│   ├── README.md               # شرح المشروع وطريقة الاستخدام
+│   └── marketing_content.md    # المحتوى التسويقي لكل حزمة
+│
+└── tests/
+    ├── test_ai.py              # اختبارات الذكاء الاصطناعي
+    ├── test_form_validation.py# اختبارات النموذج
+    └── test_package_match.py   # اختبارات تطابق الحزم مع البيانات
+

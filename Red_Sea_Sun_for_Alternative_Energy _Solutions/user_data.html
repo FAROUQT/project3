@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="css/user_data_style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>user data</title>
+    <link rel="icon" href="logo_icon.ico" class="icon">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+             <button id="darkmod" class="dark-mode-class" onclick="">
+                <i class="fas fa-sun" id="themeIcon"></i>
+                <i class="fas fa-moon" id="themeIconDark"></i>
+
+             </button>
+
+        </div>
+    </header>
+    <div class="language-selector">
+        <div class="language-dropdown" id="languageDropdown">
+            <div class="current-lang">
+                <i class="fas fa-globe"></i>
+                <span id="currentLang">English</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="lang-menu" id="langMenu">
+                <div class="lang-item" data-lang="en">English</div>
+                <div class="lang-item" data-lang="ar">العربية</div>
+                <div class="lang-item" data-lang="fr">Français</div>
+                <div class="lang-item" data-lang="es">Español</div>
+                <div class="lang-item" data-lang="de">Deutsch</div>
+            </div>
+        </div>
+    <form>
+        <div>
+            <input type="text" placeholder="First Name" required class="first-name-input">
+        </div>
+        <div>
+            <input type="text" placeholder="Last Name" required class="last-name-input">
+        </div>
+        <div>
+            <input type="email" placeholder="Email Address" required class="email-input">
+        </div>
+        <div>
+            <input type="tel" placeholder="Phone Number" required class="phone-input">
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar AI - Red Sea Sun Alternative Energy</title>
+    <link rel="stylesheet" href="css/Ai.css">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="images/logo.png" alt="Red Sea Sun Logo" class="company-logo">
+                    <div class="brand-info">
+                        <h1>Red Sea Sun</h1>
+                        <p>Alternative Energy</p>
+                    </div>
+                </div>
+                
+                <div class="header-controls">
+                    <div class="language-selector">
+                        <select id="languageSelect">
+                            <option value="en">English</option>
+                            <option value="ar">العربية</option>
+                            <option value="es">Español</option>
+                            <option value="fr">Français</option>
+                            <option value="zh">中文</option>
+                        </select>
+                    </div>
+                    
+                    <button class="theme-toggle" id="themeToggle">
+                        <span class="sun-icon">☀️</span>
+                        <span class="moon-icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="ai-section">
+                <div class="ai-header">
+                    <img src="images/ai_logo.png" alt="Solar AI Logo" class="ai-logo">
+                    <h2 id="aiTitle">Solar AI Assistant</h2>
+                    <p id="aiDescription">Your expert in solar energy solutions</p>
+                </div>
+
+                <div class="chat-container">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message ai-message">
+                            <div class="message-content">
+                                <p id="welcomeMessage">Hello! I'm your Solar AI assistant. I specialize in solar energy and can help you with questions about solar panels, installation, efficiency, costs, and renewable energy solutions. How can I help you today?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-container">
+                        <div class="input-wrapper">
+                            <input type="text" id="chatInput" placeholder="Ask me about solar energy..." autocomplete="off">
+                            <button id="sendButton" class="send-button">
+                                <span>Send</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Topics -->
+            <div class="quick-topics">
+                <h3 id="quickTopicsTitle">Quick Topics</h3>
+                <div class="topics-grid">
+                    <button class="topic-button" data-topic="solar-panels">
+                        <span id="topic1">Solar Panels</span>
+                    </button>
+                    <button class="topic-button" data-topic="installation">
+                        <span id="topic2">Installation</span>
+                    </button>
+                    <button class="topic-button" data-topic="efficiency">
+                        <span id="topic3">Efficiency</span>
+                    </button>
+                    <button class="topic-button" data-topic="costs">
+                        <span id="topic4">Costs & ROI</span>
+                    </button>
+                    <button class="topic-button" data-topic="maintenance">
+                        <span id="topic5">Maintenance</span>
+                    </button>
+                    <button class="topic-button" data-topic="battery">
+                        <span id="topic6">Battery Storage</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p id="footerText">&copy; 2024 Red Sea Sun Alternative Energy. Powered by Solar AI.</p>
+        </footer>
+    </div>
+
+    <script src="js/translations_ai.js"></script>
+    <script src="js/solarAI.js"></script>
+    <script src="js/ai app.js"></script>
+    <script src="js/api.js"></script>
+</body>
+</html>
+
